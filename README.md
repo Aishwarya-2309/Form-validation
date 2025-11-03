@@ -3,6 +3,8 @@
 This project demonstrates client-side form validation using HTML, CSS, Bootstrap, and JavaScript.  
 The form verifies user inputs to ensure correctness and prevent invalid submissions, simulating real-world website registration.
 
+![img alt](https://github.com/Aishwarya-2309/Form-validation/blob/33551d803996ded82bba2d7643c059276aa4f7f3/OutputScreenshot1.jpg)
+
 ## 🚀 Features
 
 - Validates user input for multiple fields:
