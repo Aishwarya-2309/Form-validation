@@ -1,0 +1,25 @@
+/* style.css */
+body {
+    background: linear-gradient(135deg, #d0e6f6 60%);
+    overflow: hidden;
+
+
+}
+
+.card {
+    border-radius: 16px;
+    background: #f9fcfe;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: #4a90e2;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #367ec5;
+}
